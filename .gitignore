@@ -1,0 +1,5 @@
+venv/
+win_env/
+Coding/venv/
+Coding/win_env/
+__pycache__/
